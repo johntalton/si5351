@@ -4,7 +4,7 @@ Clock Generator
 
 [![npm Version](http://img.shields.io/npm/v/@johntalton/si5351.svg)](https://www.npmjs.com/package/@johntalton/si5351)
 ![GitHub package.json version](https://img.shields.io/github/package-json/v/johntalton/si5351)
-![CI](https://github.com/johntalton/si5351/workflows/CI/badge.svg)
+[![CI](https://github.com/johntalton/si5351/actions/workflows/CI.yml/badge.svg)](https://github.com/johntalton/si5351/actions/workflows/CI.yml)
 
 # Example
 
